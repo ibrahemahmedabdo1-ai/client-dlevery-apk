@@ -1,0 +1,59 @@
+name: client_app
+description: "تطبيق العميل - نظام التوصيل الشامل (Delivery & Ride Bidding System)"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.19.0
+  cupertino_icons: ^1.0.6
+
+  # State management
+  provider: ^6.1.2
+
+  # Networking
+  http: ^1.2.1
+  dio: ^5.4.3
+
+  # Maps & Location
+  google_maps_flutter: ^2.6.1
+  geolocator: ^12.0.0
+  geocoding: ^3.0.0
+
+  # Auth & OTP
+  pin_code_fields: ^8.0.1
+  country_code_picker: ^3.0.0
+
+  # Realtime & Storage
+  socket_io_client: ^2.0.3
+  shared_preferences: ^2.2.3
+  flutter_secure_storage: ^9.2.2
+
+  # UI
+  flutter_svg: ^2.0.10+1
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  google_fonts: ^6.2.1
+
+  # Chat & Calls
+  flutter_chat_ui: ^1.6.15
+
+  # Push Notifications
+  firebase_core: ^3.1.0
+  firebase_messaging: ^15.0.1
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/images/
+    - assets/icons/
+
+flutter_intl:
+  enabled: true
